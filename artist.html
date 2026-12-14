@@ -37,10 +37,15 @@
         }
 
         .artist-profile-pic {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
+            width: 140px !important;
+            height: 140px !important;
+            min-width: 140px;
+            aspect-ratio: 1 / 1;
+            box-sizing: border-box;
+            border-radius: 50% !important;
+            clip-path: circle(50%);
             object-fit: cover;
+            object-position: center;
             border: 5px solid white;
             margin: -70px auto 20px;
             display: block;
@@ -239,8 +244,9 @@
             }
 
             .artist-profile-pic {
-                width: 100px;
-                height: 100px;
+                width: 100px !important;
+                height: 100px !important;
+                min-width: 100px;
                 margin: -50px auto 16px;
             }
 
