@@ -63,7 +63,12 @@
             font-weight: 500;
         }
 
+        /* Hide unverified artist statistics, including any stale markup. */
         .artist-stats {
+            display: none !important;
+        }
+
+        .artist-stats-original {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
             gap: 20px;
