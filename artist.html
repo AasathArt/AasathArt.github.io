@@ -38,8 +38,10 @@
         .artist-profile-pic {
             width: 140px;
             height: 140px;
-            border-radius: 50%;
+            border-radius: 50% !important;
+            aspect-ratio: 1 / 1;
             object-fit: cover;
+            clip-path: circle(50%);
             border: 5px solid white;
             margin: -70px auto 20px;
             display: block;
