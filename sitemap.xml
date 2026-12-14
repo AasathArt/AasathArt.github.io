@@ -4,6 +4,12 @@
         <loc>https://aasathart.github.io/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
-        <lastmod>2026-05-30</lastmod>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+        <loc>https://aasathart.github.io/artist.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <lastmod>2026-12-15</lastmod>
     </url>
 </urlset>
